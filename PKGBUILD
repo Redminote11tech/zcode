@@ -1,6 +1,6 @@
 # Maintainer: Z.ai community package maintainers
 pkgname=zcode
-pkgver=3.14.1
+pkgver=4.2.0
 pkgrel=1
 pkgdesc='ZCode Desktop App'
 arch=('x86_64')
@@ -10,7 +10,7 @@ depends=('gtk3' 'libnotify' 'nss' 'libxss' 'libxtst' 'xdg-utils' 'at-spi2-core' 
 optdepends=('libappindicator-gtk3: system tray indicator support')
 options=('!strip')
 source=("ZCode-${pkgver}-linux-x64.deb::https://cdn-zcode.z.ai/zcode/electron/releases/${pkgver}/linux-x64/ZCode-${pkgver}-linux-x64.deb")
-sha256sums=('2ba6d9d130fdf22af500f555a2c289fa5300712dd97052231251f8782ada3fdf')
+sha256sums=('789c58b5ab465ee3a088a27c49a0f0e9b1ee5bdf788610a2fb64547066d758da')
 
 package() {
     local deb="${srcdir}/ZCode-${pkgver}-linux-x64.deb"
